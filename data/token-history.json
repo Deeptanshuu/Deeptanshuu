@@ -251,9 +251,10 @@
    "antigravity": 867000
   },
   "2026-12-07": {
-   "claude": 114781644,
-   "hermes": 13913862,
-   "codex": 4438791,
+   "claude": 262806093,
+   "hermes": 157689554,
+   "codex": 52472009,
+   "antigravity": 28652131,
    "opencode": 949126
   }
  }
