@@ -256,6 +256,11 @@
    "codex": 52472009,
    "antigravity": 28652131,
    "opencode": 949126
+  },
+  "2026-12-08": {
+   "claude": 64782238,
+   "hermes": 38590297,
+   "antigravity": 6211628
   }
  }
 }
