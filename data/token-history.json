@@ -258,9 +258,11 @@
    "opencode": 949126
   },
   "2026-12-08": {
-   "claude": 64782238,
-   "hermes": 38590297,
-   "antigravity": 6211628
+   "hermes": 161393605,
+   "claude": 155641367,
+   "antigravity": 22623367,
+   "opencode": 351464,
+   "codex": 159334
   }
  }
 }
